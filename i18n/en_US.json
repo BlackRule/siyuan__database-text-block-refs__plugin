@@ -1,0 +1,8 @@
+{
+  "enabled": "Enable block references in database text cells",
+  "enabledDesc": "When enabled, text cells support [[/(( block picking and render ((id)) as dynamic block references.",
+  "toggleOn": "Database text block refs enabled",
+  "toggleOff": "Database text block refs disabled",
+  "newFile": "New file",
+  "settingTitle": "Database text block refs"
+}

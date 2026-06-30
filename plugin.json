@@ -1,0 +1,25 @@
+{
+  "name": "database-text-block-refs",
+  "author": "local",
+  "url": "",
+  "version": "0.1.0",
+  "minAppVersion": "3.6.5",
+  "backends": ["all"],
+  "frontends": ["all"],
+  "displayName": {
+    "en_US": "Database text block refs",
+    "zh_CN": "数据库文本块引用",
+    "zh_CHT": "資料庫文字塊引用"
+  },
+  "description": {
+    "en_US": "Insert and render dynamic block references in database text cells.",
+    "zh_CN": "在数据库文本单元格中插入并渲染动态块引用。",
+    "zh_CHT": "在資料庫文字儲存格中插入並渲染動態塊引用。"
+  },
+  "readme": {
+    "en_US": "README.md",
+    "zh_CN": "README.md",
+    "zh_CHT": "README.md"
+  },
+  "keywords": ["database", "attribute view", "block reference"]
+}
